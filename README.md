@@ -9,7 +9,7 @@ I currently test a telecom product onboarding platform at XLSMART: approval work
 | Project | What it shows |
 |---|---|
 | [QA case studies](https://github.com/permadigeofani/qa-case-studies) | Test design, negative testing and defect reports for an approval workflow and a bulk upload |
-| [Product onboarding API tests](https://github.com/permadigeofani/product-onboarding-api-tests) (demo) | 45 REST Assured and Cucumber scenarios for status rules, validation and bulk upload |
+| [Product onboarding API tests](https://github.com/permadigeofani/product-onboarding-api-tests) (demo) | 52 REST Assured and Cucumber scenarios for mobile data packages: status rules, validation and bulk upload |
 | [Hadir web automation](https://github.com/permadigeofani/hadir-web-automation) (team project) | 15 positive and negative Cucumber scenarios for an attendance system |
 | [SwagLabs web automation](https://github.com/permadigeofani/AutomationTest-SwagLabs-W04-PermadiGeofani) | Selenium, Cucumber and TestNG with the Page Object Model |
 | [SwagLabs Android automation](https://github.com/permadigeofani/Appium-Android-SwagLabs-Test) | Appium and TestNG tests for sign-in and cart |
